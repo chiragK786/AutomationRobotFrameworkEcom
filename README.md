@@ -97,10 +97,7 @@ Pass threshold defaults: **90%** stable, **75%** unstable (tweak in `Jenkinsfile
 
 ## Documentation
 
-- Markdown: [`docs/PROJECT_DOCUMENTATION.md`](docs/PROJECT_DOCUMENTATION.md)
-- PDF: [`docs/SauceDemo_Ecom_Automation_SDET_Guide.pdf`](docs/SauceDemo_Ecom_Automation_SDET_Guide.pdf)
-
-Regenerate PDF:
+Project write-up and PDF live under local `docs/` (not tracked in Git). Regenerate PDF anytime with:
 
 ```bash
 source .venv/bin/activate

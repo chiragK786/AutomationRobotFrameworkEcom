@@ -38,3 +38,6 @@ htmlcov/
 # Local secrets / overrides
 variables/local.yaml
 credentials.robot
+
+# Keep docs locally only (PDF / internal write-up — not published on GitHub)
+docs/
