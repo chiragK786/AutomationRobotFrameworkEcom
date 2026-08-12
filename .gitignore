@@ -1,0 +1,40 @@
+# Robot Framework outputs
+reports/**
+!reports/.gitkeep
+results/
+log.html
+report.html
+output.xml
+*.png
+selenium-screenshot-*.png
+browser/screenshot/
+playwright-log.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Jenkins / CI leftovers
+*.log
+.coverage
+htmlcov/
+
+# Local secrets / overrides
+variables/local.yaml
+credentials.robot

@@ -1,0 +1,18 @@
+# Test users provided by Sauce Demo (https://www.saucedemo.com)
+# Password is the same for all standard users — intentional for the demo app.
+
+STANDARD_USER: standard_user
+STANDARD_PASSWORD: secret_sauce
+
+LOCKED_USER: locked_out_user
+PROBLEM_USER: problem_user
+PERF_USER: performance_glitch_user
+ERROR_USER: error_user
+
+INVALID_PASSWORD: wrong_password
+UNKNOWN_USER: unknown_user_xyz
+
+LOCKED_ERROR: "Epic sadface: Sorry, this user has been locked out."
+BAD_CREDS_ERROR: "Epic sadface: Username and password do not match any user in this service"
+USERNAME_REQUIRED: "Epic sadface: Username is required"
+PASSWORD_REQUIRED: "Epic sadface: Password is required"

@@ -1,0 +1,7 @@
+# Shared QA defaults. Override on CLI / Jenkins with --variable.
+BROWSER: chrome
+HEADLESS: true
+IMPLICIT_WAIT: 5
+PAGE_LOAD_TIMEOUT: 30
+BASE_URL: https://www.saucedemo.com
+REPORT_DIR: reports

@@ -1,0 +1,6 @@
+# Optional Jenkins / local overrides (copy to variables/local.yaml and pass with --variablefile)
+# Example: robot --variablefile variables/local.yaml tests/
+
+BROWSER: chrome
+HEADLESS: false
+BASE_URL: https://www.saucedemo.com
